@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhlanhla Twayi — Aspiring DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <img id="bridge" src="media/mandela-bridge.svg" alt="">
+    <img id="mountain" src="media/table-mountain.svg" alt="">
+  </div>
+
+  <header class="nav glass">
+    <a href="#top" class="logo">NT</a>
+    <nav><a href="#about">About</a><a href="#stack">Stack</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Aspiring DevOps Engineer</p>
+        <h1>NHLANHLA<br>TWAYI</h1>
+        <p class="lede">I build things with code and I'm working my way into cloud and DevOps. Johannesburg to Cape Town, one commit at a time.</p>
+        <a class="btn" href="#projects">See my work</a>
+      </div>
+      <figure class="portrait glass"><img src="media/me.jpg" alt="Portrait of Nhlanhla Twayi"></figure>
+    </section>
+
+    <div class="marquee glass"><div class="track">
+      <span>DevOps</span><span>Linux</span><span>Cloud</span><span>CI/CD</span><span>Automation</span>
+      <span>DevOps</span><span>Linux</span><span>Cloud</span><span>CI/CD</span><span>Automation</span>
+    </div></div>
+
+    <section id="about" class="wrap">
+      <h2>About me</h2>
+      <p class="about-lead">I'm a developer and student from South Africa's Vaal Triangle, working toward a role as a cloud or DevOps engineer. I like understanding how things work underneath, which is why I keep going back to C++ and Linux.</p>
+      <div class="grid facts">
+        <div class="card glass tilt"><h3>Learning now</h3><p>Cisco Networking Basics, AWS Cloud Practitioner Essentials, C++ memory and data structures, microeconomics and linear algebra.</p></div>
+        <div class="card glass tilt"><h3>Certificates</h3><p>Introduction to Cybersecurity and Introduction to Cisco Packet Tracer.</p></div>
+        <div class="card glass tilt"><h3>Built so far</h3><p>Four responsive websites, a study timer web app and a C++ vending machine.</p></div>
+        <div class="card glass tilt"><h3>Up next</h3><p>MIT's free online computer science course, as a proper learning path.</p></div>
+        <div class="card glass tilt"><h3>Daily habits</h3><p>Aiming for a 5am run, two coding sessions, and daily maths and psychology study.</p></div>
+        <div class="card glass tilt"><h3>Outside code</h3><p>Fitness, gaming and investing.</p></div>
+      </div>
+    </section>
+
+    <section id="stack" class="wrap">
+      <h2>Stack</h2>
+      <div class="grid stack">
+        <div class="card glass tilt"><h3>Frontend</h3><p>React · TypeScript · JavaScript</p></div>
+        <div class="card glass tilt"><h3>Backend</h3><p>Node.js · Express</p></div>
+        <div class="card glass tilt"><h3>Databases</h3><p>MongoDB · PostgreSQL</p></div>
+        <div class="card glass tilt"><h3>Systems</h3><p>C++ · Linux</p></div>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Projects</h2>
+      <div class="grid projects">
+        <a class="card glass tilt" href="https://github.com/YOUR-USERNAME/StudyTimerTracker" target="_blank" rel="noopener">
+          <span class="tag">Web app</span><h3>StudyTimerTracker</h3>
+          <p>A study timer website for tracking focused sessions.</p><span class="arrow">View on GitHub →</span>
+        </a>
+        <a class="card glass tilt" href="https://github.com/YOUR-USERNAME/Vending_machine" target="_blank" rel="noopener">
+          <span class="tag">Project</span><h3>Vending Machine</h3>
+          <p>A vending machine project built in code.</p><span class="arrow">View on GitHub →</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Let's talk</h2>
+      <div class="links">
+        <a class="btn" href="https://wa.me/27693589436" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn ghost" href="https://instagram.com/bunhlanhlatwayi" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn ghost" href="https://www.tiktok.com/@nhlakscodes" target="_blank" rel="noopener">TikTok</a>
+        <a class="btn ghost" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Nhlanhla Twayi</footer>
+
+  <script>
+    const bridge = document.getElementById('bridge'), mountain = document.getElementById('mountain');
+    function onScroll() {
+      const max = document.body.scrollHeight - innerHeight, p = Math.min(scrollY / (max || 1), 1);
+      bridge.style.opacity = 1 - p * 1.4; mountain.style.opacity = Math.min(p * 1.4, 1);
+      bridge.style.transform = `scale(${1 + p * 0.12}) translateY(${p * -40}px)`;
+      mountain.style.transform = `scale(${1.12 - p * 0.12}) translateY(${(1 - p) * 40}px)`;
+    }
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    document.querySelectorAll('.tilt').forEach(el => {
+      el.addEventListener('mousemove', e => {
+        const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = `perspective(700px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-4px)`;
+      });
+      el.addEventListener('mouseleave', () => el.style.transform = '');
+    });
+  </script>
+</body>
+</html>
