@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef6"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <style>
+      .cloud{animation:roll 18s ease-in-out infinite alternate}.wave{animation:bob 6s ease-in-out infinite alternate}
+      @keyframes roll{from{transform:translateX(-60px)}to{transform:translateX(60px)}}
+      @keyframes bob{to{transform:translateY(8px)}}
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <path d="M0 640 L200 500 L420 540 L700 420 L1000 450 L1300 380 L1600 460 L1600 900 L0 900Z" fill="#e3e8ef"/>
+  <path d="M0 720 L0 560 L180 540 L300 410 L420 385 L1180 375 L1300 395 L1420 520 L1600 565 L1600 900 L0 900Z" fill="#b8c2d0"/>
+  <path d="M300 410 L420 385 L1180 375 L1300 395 L1260 430 L360 440Z" fill="#d3dae4"/>
+  <g class="cloud" fill="#fff" opacity=".95"><ellipse cx="640" cy="400" rx="260" ry="34"/><ellipse cx="900" cy="415" rx="300" ry="40"/><ellipse cx="1120" cy="405" rx="200" ry="28"/></g>
+  <g class="wave"><rect y="720" width="1600" height="180" fill="#dfe6ef"/><rect y="760" width="1600" height="140" fill="#fff" opacity=".6"/></g>
+  <path d="M0 720 Q400 690 800 715 T1600 700 L1600 740 L0 740Z" fill="#fff" opacity=".8"/>
+</svg>
